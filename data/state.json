@@ -1,7 +1,7 @@
 {
   "schema_version": 5,
-  "last_check": "29/12/2026 17:31",
-  "last_success": "2026-12-29T17:31:54.720336-03:00",
+  "last_check": "30/12/2026 13:43",
+  "last_success": "2026-12-30T13:43:24.134566-03:00",
   "status": "Monitorando",
   "total_nrs": 38,
   "sources": {
@@ -9,7 +9,7 @@
       "page_hash": "49847b8dedddf1f46938cb2353d9425d",
       "label": "Portarias SST — MTE",
       "critical": true,
-      "last_ok": "29/12/2026 17:31",
+      "last_ok": "30/12/2026 13:43",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -44,7 +44,7 @@
       "page_hash": "28aacf7a0c03cb272e8b6e84b7e47bc7",
       "label": "Índice das Normas Regulamentadoras — MTE",
       "critical": true,
-      "last_ok": "29/12/2026 17:31",
+      "last_ok": "30/12/2026 13:43",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -96,7 +96,7 @@
     "dou_sst": {
       "label": "Diário Oficial da União — Seção 1",
       "critical": true,
-      "last_ok": "29/12/2026 17:31",
+      "last_ok": "30/12/2026 13:43",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -104,9 +104,9 @@
       "known_ids": [
         "65175bcbecc5e02c",
         "336991fb422b2caf",
+        "4206259e04361c32",
         "a2d6c085649222f2",
-        "a5246ab0a44b4c4c",
-        "fea7410c419c6169"
+        "a5246ab0a44b4c4c"
       ],
       "truncado": null,
       "extra": null,
@@ -115,7 +115,7 @@
     "abnt_sst": {
       "label": "ABNT — normas técnicas publicadas",
       "critical": false,
-      "last_ok": "29/12/2026 17:31",
+      "last_ok": "30/12/2026 13:43",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -147,24 +147,21 @@
     "dou_ambiental": {
       "label": "Diário Oficial da União — ambiental",
       "critical": true,
-      "last_ok": "29/12/2026 17:31",
+      "last_ok": "30/12/2026 13:43",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
-      "item_count": 11,
+      "item_count": 8,
       "truncado": null,
       "known_ids": [
         "a2d6c085649222f2",
-        "823765387074dee4",
-        "83644cceb32f01c0",
         "65175bcbecc5e02c",
         "030db343281959c9",
         "a66d3714ad835b93",
         "6c0279696857fe40",
         "feb96e7f001c6e0d",
         "0868781093afe722",
-        "13a3ca4fdc7ca15c",
-        "7daf7623b43a3259"
+        "13a3ca4fdc7ca15c"
       ],
       "extra": null,
       "kind": "dou_search"
@@ -172,7 +169,7 @@
     "mma_legislacao": {
       "label": "Legislação ambiental — base do MMA",
       "critical": false,
-      "last_ok": "29/12/2026 17:31",
+      "last_ok": "30/12/2026 13:43",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -192,7 +189,7 @@
         "cadencia": "anual",
         "atualizado_em": "2026-09-23",
         "recursos": 7,
-        "dias_desde_atualizacao": 96
+        "dias_desde_atualizacao": 97
       },
       "kind": "ckan_dataset",
       "baseline_reset": "2026-09-22-ckan"
@@ -200,7 +197,7 @@
     "conama_atos": {
       "label": "Atos normativos — CONAMA",
       "critical": false,
-      "last_ok": "29/12/2026 17:31",
+      "last_ok": "30/12/2026 13:43",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -220,7 +217,7 @@
     "ipaam_legislacao": {
       "label": "Legislação ambiental — IPAAM (AM)",
       "critical": false,
-      "last_ok": "29/12/2026 17:31",
+      "last_ok": "30/12/2026 13:43",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -359,6 +356,23 @@
         "sustentabilidade"
       ],
       "relevante": true
+    },
+    {
+      "id": "dou_sst_4206259e04361c32",
+      "titulo": "LEI Nº 15.618, DE 29 DE DEZEMBRO DE 2026",
+      "link": "https://www.in.gov.br/web/dou/-/lei-n-15.618-de-29-de-dezembro-de-2026-753320771",
+      "fonte": "Diário Oficial da União — Seção 1",
+      "busca": "\"segurança e saúde no trabalho\"",
+      "data": "2026-12-30",
+      "data_fmt": "30/12/2026",
+      "tipo": "DOU",
+      "orgao": "Atos do Poder Legislativo",
+      "ementa": "fabricantes, de acordo com o homologado pela autoridade competente, preservadas as demais normas de  segurança  ... e  saúde no trabalho .\" Art. 2º Esta Lei entra em vigor na data de sua publicação. Brasília, 29 de dezembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA Alexandre Rocha Santos Padilha Luiz Marinho George André Palermo Santoro Guilherme Castro Boulos",
+      "iid": "4206259e04361c32",
+      "prioridade": "baixa",
+      "eixo": "sst",
+      "termos": [],
+      "relevante": false
     }
   ],
   "recent_changes": [
@@ -463,6 +477,23 @@
         "sustentabilidade"
       ],
       "relevante": true
+    },
+    {
+      "id": "dou_sst_4206259e04361c32",
+      "titulo": "LEI Nº 15.618, DE 29 DE DEZEMBRO DE 2026",
+      "link": "https://www.in.gov.br/web/dou/-/lei-n-15.618-de-29-de-dezembro-de-2026-753320771",
+      "fonte": "Diário Oficial da União — Seção 1",
+      "busca": "\"segurança e saúde no trabalho\"",
+      "data": "2026-12-30",
+      "data_fmt": "30/12/2026",
+      "tipo": "DOU",
+      "orgao": "Atos do Poder Legislativo",
+      "ementa": "fabricantes, de acordo com o homologado pela autoridade competente, preservadas as demais normas de  segurança  ... e  saúde no trabalho .\" Art. 2º Esta Lei entra em vigor na data de sua publicação. Brasília, 29 de dezembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA Alexandre Rocha Santos Padilha Luiz Marinho George André Palermo Santoro Guilherme Castro Boulos",
+      "iid": "4206259e04361c32",
+      "prioridade": "baixa",
+      "eixo": "sst",
+      "termos": [],
+      "relevante": false
     }
   ],
   "history": [
@@ -2942,9 +2973,26 @@
         "sustentabilidade"
       ],
       "relevante": true
+    },
+    {
+      "id": "dou_sst_4206259e04361c32",
+      "titulo": "LEI Nº 15.618, DE 29 DE DEZEMBRO DE 2026",
+      "link": "https://www.in.gov.br/web/dou/-/lei-n-15.618-de-29-de-dezembro-de-2026-753320771",
+      "fonte": "Diário Oficial da União — Seção 1",
+      "busca": "\"segurança e saúde no trabalho\"",
+      "data": "2026-12-30",
+      "data_fmt": "30/12/2026",
+      "tipo": "DOU",
+      "orgao": "Atos do Poder Legislativo",
+      "ementa": "fabricantes, de acordo com o homologado pela autoridade competente, preservadas as demais normas de  segurança  ... e  saúde no trabalho .\" Art. 2º Esta Lei entra em vigor na data de sua publicação. Brasília, 29 de dezembro de 2026; 205º da Independência e 138º da República. LUIZ INÁCIO LULA DA SILVA Alexandre Rocha Santos Padilha Luiz Marinho George André Palermo Santoro Guilherme Castro Boulos",
+      "iid": "4206259e04361c32",
+      "prioridade": "baixa",
+      "eixo": "sst",
+      "termos": [],
+      "relevante": false
     }
   ],
-  "last_check_iso": "2026-12-29T17:31:54.720336-03:00",
+  "last_check_iso": "2026-12-30T13:43:24.134566-03:00",
   "sources_ok": 8,
   "sources_total": 8,
   "failures": [],
