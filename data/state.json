@@ -1,15 +1,15 @@
 {
   "schema_version": 5,
-  "last_check": "01/01/2027 15:39",
-  "last_success": "2027-01-01T14:00:50.976142-03:00",
-  "status": "Falha na verificação",
+  "last_check": "01/01/2027 17:36",
+  "last_success": "2027-01-01T17:36:33.802775-03:00",
+  "status": "Monitorando",
   "total_nrs": 38,
   "sources": {
     "mte_portarias": {
       "page_hash": "49847b8dedddf1f46938cb2353d9425d",
       "label": "Portarias SST — MTE",
       "critical": true,
-      "last_ok": "01/01/2027 15:39",
+      "last_ok": "01/01/2027 17:36",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -44,7 +44,7 @@
       "page_hash": "28aacf7a0c03cb272e8b6e84b7e47bc7",
       "label": "Índice das Normas Regulamentadoras — MTE",
       "critical": true,
-      "last_ok": "01/01/2027 15:39",
+      "last_ok": "01/01/2027 17:36",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -96,9 +96,9 @@
     "dou_sst": {
       "label": "Diário Oficial da União — Seção 1",
       "critical": true,
-      "last_ok": "01/01/2027 14:00",
-      "last_error": "nenhuma consulta ao DOU respondeu: HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22norma+regulamentadora%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas | HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22normas+regulamentadoras%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas | HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22seguran%C3%A7a+e+sa%C3%BAde+no+trabalho%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas",
-      "consecutive_failures": 2,
+      "last_ok": "01/01/2027 17:36",
+      "last_error": null,
+      "consecutive_failures": 0,
       "degraded": false,
       "item_count": 5,
       "known_ids": [
@@ -115,7 +115,7 @@
     "abnt_sst": {
       "label": "ABNT — normas técnicas publicadas",
       "critical": false,
-      "last_ok": "01/01/2027 15:39",
+      "last_ok": "01/01/2027 17:36",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -147,9 +147,9 @@
     "dou_ambiental": {
       "label": "Diário Oficial da União — ambiental",
       "critical": true,
-      "last_ok": "01/01/2027 14:00",
-      "last_error": "nenhuma consulta ao DOU respondeu: HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22licenciamento+ambiental%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas | HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22res%C3%ADduos+s%C3%B3lidos%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas | HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22log%C3%ADstica+reversa%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas",
-      "consecutive_failures": 2,
+      "last_ok": "01/01/2027 17:36",
+      "last_error": null,
+      "consecutive_failures": 0,
       "degraded": false,
       "item_count": 5,
       "truncado": null,
@@ -166,7 +166,7 @@
     "mma_legislacao": {
       "label": "Legislação ambiental — base do MMA",
       "critical": false,
-      "last_ok": "01/01/2027 15:39",
+      "last_ok": "01/01/2027 17:36",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -194,7 +194,7 @@
     "conama_atos": {
       "label": "Atos normativos — CONAMA",
       "critical": false,
-      "last_ok": "01/01/2027 15:39",
+      "last_ok": "01/01/2027 17:36",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -214,7 +214,7 @@
     "ipaam_legislacao": {
       "label": "Legislação ambiental — IPAAM (AM)",
       "critical": false,
-      "last_ok": "01/01/2027 15:39",
+      "last_ok": "01/01/2027 17:36",
       "last_error": null,
       "consecutive_failures": 0,
       "degraded": false,
@@ -3028,13 +3028,10 @@
       "relevante": true
     }
   ],
-  "last_check_iso": "2027-01-01T15:39:43.391334-03:00",
-  "sources_ok": 6,
+  "last_check_iso": "2027-01-01T17:36:33.802775-03:00",
+  "sources_ok": 8,
   "sources_total": 8,
-  "failures": [
-    "Diário Oficial da União — Seção 1 (2x seguidas): nenhuma consulta ao DOU respondeu: HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22norma+regulamentadora%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas | HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22normas+regulamentadoras%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas | HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22seguran%C3%A7a+e+sa%C3%BAde+no+trabalho%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas",
-    "Diário Oficial da União — ambiental (2x seguidas): nenhuma consulta ao DOU respondeu: HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22licenciamento+ambiental%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas | HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22res%C3%ADduos+s%C3%B3lidos%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas | HTTP 502 em https://www.in.gov.br/consulta/-/buscar/dou?q=%22log%C3%ADstica+reversa%22&s=do1&exactDate=personalizado&publishFrom=25-12-2026&publishTo=01-01-2027&sortType=0&delta=50 após 3 tentativas"
-  ],
+  "failures": [],
   "nrs": [
     {
       "nr": "NR-01",
